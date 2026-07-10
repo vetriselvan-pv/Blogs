@@ -1,3 +1,12 @@
 <app-menu-bar /> 
 
+<input type="text"  [(ngModel)]="text" >
+
+<pre>
+    <span>Debounced Signal</span>
+    {{
+        debouncedSignal.value()
+    }}
+</pre>
+
 <router-outlet />
