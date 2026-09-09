@@ -16,5 +16,17 @@ export const routes: Routes = [
     {
       path: 'contact',
       loadComponent: () => import('./page/contact/contact').then((m) => m.Contact)
+    },
+    {
+      path : 'operator',
+      loadComponent : () => import('./page/operator/operator').then( m => m.ZipOperator)
+    },
+    {
+      path: 'autosave',
+      loadComponent: () => import('./page/autosave/autosave').then(m => m.Autosave)
+    },
+    {
+      path: 'combine-latest',
+      loadComponent: () => import('./page/combine-latest/combine-latest').then(m => m.CombineLatestComponent)
     }
 ];

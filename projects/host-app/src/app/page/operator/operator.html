@@ -1,0 +1,34 @@
+<div class="container">
+    <div class="palette">
+        <ul>
+            <li><h2>Words</h2></li>
+            @for (word of words(); track $index) {
+                <li (click)="wordClick(word)">
+                    <span>
+                        <b>
+                            {{
+                                word
+                            }}
+                        </b>
+                    </span>
+                </li>
+            }
+        </ul>
+    </div>
+    <div class="palette">
+        <ul>
+            <li><h4>Number</h4></li>
+            @for (num of numbers(); track $index) {
+                <li (click)="numberClick(num)" >
+                    <span>
+                        <b>
+                            {{
+                                num
+                            }}
+                        </b>
+                    </span>
+                </li>
+            }
+        </ul>
+    </div>
+</div>

@@ -1,0 +1,16 @@
+.container{
+    display:  flex;
+    flex-direction: row; 
+    margin: auto;
+}
+.palette {
+    flex : 0 0  50%
+}
+ul {
+    border: 1px solid #ddd;
+
+}
+li{
+    border-bottom: 1px solid #ddd;   
+    padding: 8px;  
+}

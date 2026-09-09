@@ -1,0 +1,16 @@
+<div class="autosave-container">
+  <h2>Autosave (concatMap)</h2>
+  <p>
+    Type in the input below. <code>concatMap</code> ensures that every save operation finishes before the next one starts, preserving the exact order of values typed.
+  </p>
+  
+  <div class="input-section">
+    <label for="content">Document Content:</label>
+    <textarea id="content" [formControl]="contentControl" rows="5" placeholder="Type something to trigger autosave..."></textarea>
+  </div>
+
+  <div class="status-section">
+    <p>Status: <strong>{{ saveStatus() }}</strong></p>
+    <p>Last Saved Value: <strong>{{ savedValue() }}</strong></p>
+  </div>
+</div>

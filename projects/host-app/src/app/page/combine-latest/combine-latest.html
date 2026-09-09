@@ -1,0 +1,36 @@
+<div class="page-container">
+  <h1>CombineLatest Operator Example</h1>
+  <p>The <code>combineLatest</code> operator waits for all observables to emit at least one value, and then it emits an array of the latest values from each observable every time any of them emits.</p>
+
+  <div class="container">
+      <div class="palette">
+          <ul>
+              <li><h2>Colors</h2></li>
+              @for (color of colors(); track $index) {
+                  <li (click)="colorClick(color)">
+                      <span>
+                          <b>{{ color }}</b>
+                      </span>
+                  </li>
+              }
+          </ul>
+      </div>
+      <div class="palette">
+          <ul>
+              <li><h2>Sizes</h2></li>
+              @for (size of sizes(); track $index) {
+                  <li (click)="sizeClick(size)" >
+                      <span>
+                          <b>{{ size }}</b>
+                      </span>
+                  </li>
+              }
+          </ul>
+      </div>
+  </div>
+
+  <div class="result-box">
+    <h2>Result:</h2>
+    <p><b>{{ result() }}</b></p>
+  </div>
+</div>
